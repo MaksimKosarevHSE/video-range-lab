@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Видео по частям</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/range.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Видео по частям</h1>
+            <p>Перемотай ролик или запроси конкретные байты. Оба действия используют один MP4 на сервере nginx.</p>
+        </header>
+
+        <section class="player" aria-label="Тестовое видео">
+            <video controls playsinline preload="metadata" src="/lab/demo.mp4"></video>
+            <div class="file-links">
+                <a href="/lab/demo.mp4" download>Скачать MP4</a>
+                <a href="/lab/demo.sha256">Контрольная сумма SHA-256</a>
+            </div>
+        </section>
+
+        <section class="probe" aria-labelledby="range-title">
+            <h2 id="range-title">Проверить диапазон</h2>
+            <form id="range-form">
+                <label for="offset">Начальный байт
+                    <input id="offset" name="offset" type="number" min="0" step="1" value="0" required>
+                </label>
+                <label for="length">Размер, байт
+                    <input id="length" name="length" type="number" min="1" max="65536" step="1" value="1024" required>
+                </label>
+                <button id="send" type="submit">Запросить</button>
+            </form>
+            <p class="status" id="status" role="status"></p>
+            <dl id="result" hidden>
+                <div><dt>Range</dt><dd id="range"></dd></div>
+                <div><dt>HTTP</dt><dd id="http-status"></dd></div>
+                <div><dt>Content-Range</dt><dd id="content-range"></dd></div>
+                <div><dt>Получено</dt><dd id="received"></dd></div>
+            </dl>
+        </section>
+    </main>
+</body>
+</html>

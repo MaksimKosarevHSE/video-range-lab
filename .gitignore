@@ -1,0 +1,8 @@
+/bin/
+/out/
+*.mp4
+*.mp4.lock
+*.part
+*.part.json
+*.pcap
+*.pcapng
