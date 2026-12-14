@@ -1,0 +1,4 @@
+[14/Dec/2026:18:42:38 +0000] "GET /lab/demo.mp4 HTTP/1.1" 206 2539206 range="bytes=0-" if_range="-" content_range="bytes 0-33830185/33830186" etag="\x226b203873-204352a\x22" time=0.129
+[14/Dec/2026:18:42:45 +0000] "GET /lab/demo.mp4 HTTP/1.1" 206 1024 range="bytes=0-1023" if_range="-" content_range="bytes 0-1023/33830186" etag="\x226b203873-204352a\x22" time=0.000
+[14/Dec/2026:18:43:00 +0000] "GET /lab/demo.mp4 HTTP/1.1" 206 2539199 range="bytes=15859712-33830185" if_range="\x226b203873-204352a\x22" content_range="bytes 15859712-33830185/33830186" etag="\x226b203873-204352a\x22" time=0.095
+[14/Dec/2026:18:43:00 +0000] "GET /lab/demo.mp4 HTTP/1.1" 206 3817151 range="bytes=16580287-33830185" if_range="\x226b203873-204352a\x22" content_range="bytes 16580287-33830185/33830186" etag="\x226b203873-204352a\x22" time=0.090

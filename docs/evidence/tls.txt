@@ -1,0 +1,21 @@
+Connecting to 194.67.121.17
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_256_GCM_SHA384
+Peer certificate: CN=files.nightbuild.ru
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Verified peername: files.nightbuild.ru
+Negotiated TLS1.3 group: X25519MLKEM768
+DONE
+subject=CN=files.nightbuild.ru
+issuer=C=US, O=Let's Encrypt, CN=YE1
+notBefore=Dec 14 17:42:23 2026 GMT
+notAfter=Mar 14 17:42:22 2027 GMT
+X509v3 Subject Alternative Name:
+    DNS:files.nightbuild.ru
+
+$ certbot renew --dry-run --run-deploy-hooks --cert-name files.nightbuild.ru
+Congratulations, all simulated renewals succeeded:
+  /etc/letsencrypt/live/files.nightbuild.ru/fullchain.pem (success)
